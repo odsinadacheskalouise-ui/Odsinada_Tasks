@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Student Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8fc;
+    color: #51445a;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #ead9e8;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #b46ca5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #68556e;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+/* HERO */
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f9d9ed, #e8ddff);
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #82568f;
+}
+
+.hero p {
+    margin: 15px auto;
+    max-width: 550px;
+    font-size: 16px;
+}
+
+.tag {
+    display: inline-block;
+    background: white;
+    color: #aa70a9;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.hero button {
+    border: none;
+    padding: 12px 25px;
+    background: #b779b5;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.hero button:hover {
+    background: #98649f;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    color: #a66ca5;
+}
+
+.section-title p {
+    color: #927e97;
+    margin-top: 8px;
+}
+
+/* ABOUT */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.profile {
+    background: linear-gradient(145deg, #f8dced, #e8ddff);
+    min-height: 250px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 65px;
+}
+
+.about-text h3 {
+    color: #a66ca5;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    line-height: 1.9;
+}
+
+.info {
+    margin-top: 18px;
+    line-height: 2;
+}
+
+/* SKILLS */
+.skills {
+    background: #fcf0f8;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: white;
+    padding: 13px 23px;
+    border-radius: 15px;
+    color: #9b6b9d;
+    box-shadow: 0 3px 10px #ead9e8;
+}
+
+/* TASKS */
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.task-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px #eadce9;
+    transition: 0.3s;
+    border-top: 4px solid #d8a5ce;
+}
+
+.task-card:hover {
+    transform: translateY(-7px);
+}
+
+.task-card h3 {
+    color: #a66ca5;
+    margin: 12px 0;
+}
+
+.task-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.task-number {
+    font-size: 28px;
+}
+
+/* CONTACT */
+.contact {
+    background: linear-gradient(135deg, #f9d9ed, #e8ddff);
+    text-align: center;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    padding: 25px;
+    text-align: center;
+    background: white;
+    color: #a17a9e;
+    font-size: 13px;
+}
+
+/* MOBILE */
+@media(max-width: 650px) {
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">♡ My Portfolio</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#tasks">Tasks</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <div>
+        <span class="tag">✦ STUDENT PORTFOLIO ✦</span>
+        <h1>Hello, I'm Cheska Louise Odsinada! ♡</h1>
+        <p>
+            Welcome to my personal portfolio!
+        </p>
+        <button onclick="document.getElementById('about').scrollIntoView()">
+            Get to know me →
+        </button>
+    </div>
+</div>
+
+<!-- ABOUT ME -->
+<section id="about">
+    <div class="section-title">
+        <h2>About Me 🌷</h2>
+        <p>A little introduction about myself</p>
+    </div>
+
+    <div class="about">
+        <div class="profile">
+            📸
+        </div>
+
+        <div class="about-text">
+            <h3>Hi! Nice to meet you!</h3>
+            <p>
+                I am a first-year Bachelor of Science in Information
+                Technology (BSIT) student. I am currently learning
+                different programming concepts and developing my
+                skills in technology. I enjoy exploring new things,
+                solving problems, and improving my knowledge through
+                different school activities and projects.
+            </p>
+
+            <div class="info">
+                <p><b>🎓 Course:</b> BS Information Technology</p>
+                <p><b>🏫 University:</b> National University</p>
+                <p><b>💻 Interest:</b> Programming and Technology</p>
+                <p><b>🌸 Goal:</b> To become a skilled IT professional</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+   
+</section>
+
+<!-- MY TASKS -->
+<section id="tasks">
+    <div class="section-title">
+        <h2>My Laboratory Tasks 📚</h2>
+        <p>My programming activities and school projects</p>
+    </div>
+
+    <div class="task-grid">
+
+        <div class="task-card">
+            <div class="task-number">01 🌷</div>
+            <h3>Laboratory Task 1</h3>
+            <p>
+                labtask_1.pdf
+            </p>
+            <p><b>Status:</b> Completed</p>
+        </div>
+
+        <div class="task-card">
+            <div class="task-number">02 🌷</div>
+            <h3>Laboratory Task 2</h3>
+            <p>
+                labtask_2.pdf
+            </p>
+            <p><b>Status:</b> Completed</p>
+        </div>
+
+        <div class="task-card">
+            <div class="task-number">03 🌷</div>
+            <h3>Laboratory Task 3</h3>
+            <p>
+                Labtask_3.pdf
+            </p>
+            <p><b>Status:</b> Completed</p>
+        </div>
+
+        <div class="task-card">
+            <div class="task-number">04 🌷</div>
+            <h3>Laboratory Task 4</h3>
+            <p>
+                labtask_4.pdf
+            </p>
+            <p><b>Status:</b> Completed</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="section-title">
+        <h2>Thank You for Visiting! ♡</h2>
+        
+    </div>
+</section>
+
+<footer>
+    <p>Made with ♡ | My Student Portfolio © 2026</p>
+</footer>
+
+</body>
+</html>
